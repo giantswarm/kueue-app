@@ -2,26 +2,26 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: Prepare release v0.20.7 (#19129)
-      sha: e854ec82e404436b261c81f0341ac9de8508f97c
+      commitTitle: Prepare release v0.21.0 (#19981)
+      sha: 4a96ab96c2a68a43d735d70bf75d2d7f38f47b17
       tags:
-      - v0.20.7
+      - v0.21.0
     path: .
   path: helm/kueue/templates
 - contents:
   - git:
-      commitTitle: Prepare release v0.20.7 (#19129)
-      sha: e854ec82e404436b261c81f0341ac9de8508f97c
+      commitTitle: Prepare release v0.21.0 (#19981)
+      sha: 4a96ab96c2a68a43d735d70bf75d2d7f38f47b17
       tags:
-      - v0.20.7
+      - v0.21.0
     path: .
   path: helm/kueue/tests
 - contents:
   - git:
-      commitTitle: Prepare release v0.20.7 (#19129)
-      sha: e854ec82e404436b261c81f0341ac9de8508f97c
+      commitTitle: Prepare release v0.21.0 (#19981)
+      sha: 4a96ab96c2a68a43d735d70bf75d2d7f38f47b17
       tags:
-      - v0.20.7
+      - v0.21.0
     path: .
   path: upstream
 kind: LockConfig
